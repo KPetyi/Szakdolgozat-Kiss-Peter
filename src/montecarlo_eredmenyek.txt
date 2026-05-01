@@ -1,0 +1,9 @@
+1. java.util.Random eredménye:
+   Kiszámolt Pi: 3.14117936
+   Eltérés:      4.1329358979291797E-4
+   Futási idő:   5.9758506 másodperc
+
+2. Xoroshiro128+ eredménye:
+   Kiszámolt Pi: 3.14154604
+   Eltérés:      4.661358979296537E-5
+   Futási idő:   0.4337521 másodperc

@@ -1,0 +1,4 @@
+Kártyakeverés teszt indítása (10000000)...
+
+java.util.Random keverési idő: 11.3237031 másodperc
+Xoroshiro128+ keverési idő:    3.9045522 másodperc
